@@ -25,7 +25,8 @@
     "noUncheckedSideEffectImports": true,
 
     "baseUrl": "./src",
-    "rootDir": "./"
+    "rootDir": "./",
+    "allowSyntheticDefaultImports": true
   },
   "include": ["src"]
 }
