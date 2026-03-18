@@ -1,1 +1,1 @@
-export { RHFForm } from './ui';
+export { RegistrationForm } from './ui';

@@ -15,10 +15,12 @@ export const Header: FC = () => {
                         Home
                     </Typography>
                 </Link>
-
                 <Box component="nav" sx={{ ml: 'auto' }}>
-                    <Link href="/rhf" sx={{ mx: 1 }}>
-                        RHF
+                    <Link href="/registration" sx={{ mx: 1 }}>
+                        Форма регистрации
+                    </Link>
+                    <Link href="/newsletter_wizard" sx={{ mx: 1 }}>
+                        Визард
                     </Link>
                 </Box>
             </Toolbar>
