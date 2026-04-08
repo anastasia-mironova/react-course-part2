@@ -1,4 +1,4 @@
-import { AppBar, Box, Link, Toolbar, Typography } from '@mui/material';
+import { AppBar, Link, Toolbar, Typography } from '@mui/material';
 import type { FC } from 'react';
 
 export const Header: FC = () => {
@@ -7,21 +7,26 @@ export const Header: FC = () => {
             position="static"
             color="default"
             elevation={0}
-            sx={{ borderBottom: (theme) => `1px solid ${theme.palette.divider}` }}
+            sx={{
+                borderBottom: (theme) => `1px solid ${theme.palette.divider}`,
+            }}
         >
             <Toolbar>
                 <Link href={'/'} variant="button">
                     <Typography variant="h6" component="h6">
-                        Home
+                        Главная
                     </Typography>
                 </Link>
-
-                <Box component="nav" sx={{ ml: 'auto' }}>
-                    <Link href="/rhf" sx={{ mx: 1 }}>
-                        RHF
-                    </Link>
-                </Box>
+                <Link href="/login" sx={{ mx: 1 }}>
+                    Login
+                </Link>
+                <Link href="/profile" sx={{ mx: 1 }}>
+                    Profile
+                </Link>
+                <Link href="/public" sx={{ mx: 1 }}>
+                    Public
+                </Link>
             </Toolbar>
         </AppBar>
     );
-};
+}

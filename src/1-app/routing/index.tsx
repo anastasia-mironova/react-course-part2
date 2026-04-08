@@ -1,7 +1,10 @@
 import { createBrowserRouter } from 'react-router';
-import { App } from '1-app/App';
-import { NotFoundPage } from '2-pages/NotFound';
-import { RHFPage } from '2-pages/RHF';
+import { App } from '../App';
+
+import { ProtectedRoute } from './ProtectedRoute';
+import { LoginPage } from '2-pages/login';
+import { ProfilePage } from '2-pages/profile';
+import { PublicPage } from '2-pages/public';
 
 export const router = createBrowserRouter([
     {
@@ -9,13 +12,25 @@ export const router = createBrowserRouter([
         element: <App />,
         children: [
             {
-                path: 'rhf',
-                element: <RHFPage />,
+                element: <ProtectedRoute />,
+                children: [
+                    {
+                        path: '/profile',
+                        element: <ProfilePage />,
+                    },
+                ],
             },
-
+            {
+                path: 'login',
+                element: <LoginPage />,
+            },
+            {
+                path: 'public',
+                element: <PublicPage />,
+            },
             {
                 path: '*',
-                element: <NotFoundPage />,
+                element: <div>Not found page</div>,
             },
         ],
     },
