@@ -26,6 +26,9 @@ export const Header: FC = () => {
                 <Link href="/public" sx={{ mx: 1 }}>
                     Public
                 </Link>
+                <Link href="/portalshowcase" sx={{ mx: 1 }}>
+                    Portal Show Case
+                </Link>
             </Toolbar>
         </AppBar>
     );
