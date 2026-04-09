@@ -5,7 +5,6 @@ import { withProviders } from './providers';
 
 export const App = withProviders(() => {
     return (
-        <>
             <Box
                 sx={{
                     display: 'flex',
@@ -18,6 +17,5 @@ export const App = withProviders(() => {
                     <Outlet />
                 </Container>
             </Box>
-        </>
     );
 });

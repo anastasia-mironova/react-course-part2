@@ -5,6 +5,7 @@ import { ProtectedRoute } from './ProtectedRoute';
 import { LoginPage } from '2-pages/login';
 import { ProfilePage } from '2-pages/profile';
 import { PublicPage } from '2-pages/public';
+import { PortalShowcasePage } from '2-pages/PortalShowcasePage';
 
 export const router = createBrowserRouter([
     {
@@ -27,6 +28,10 @@ export const router = createBrowserRouter([
             {
                 path: 'public',
                 element: <PublicPage />,
+            },
+            {
+                path: 'portalshowcase',
+                element: <PortalShowcasePage />,
             },
             {
                 path: '*',

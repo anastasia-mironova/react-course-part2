@@ -1,10 +1,9 @@
-import { ThemeProvider } from '@mui/material';
 import CssBaseline from '@mui/material/CssBaseline';
 import type { ComponentType } from 'react';
-import { theme } from './theme';
+import { ThemeProvider } from '6-shared/lib/themeContext';
 
 export const withTheme = (WrappedComponent: ComponentType) => () => (
-    <ThemeProvider theme={theme}>
+    <ThemeProvider>
         <CssBaseline />
         <WrappedComponent />
     </ThemeProvider>
