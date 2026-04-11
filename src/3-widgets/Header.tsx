@@ -26,6 +26,9 @@ export const Header: FC = () => {
                 <Link href="/public" sx={{ mx: 1 }}>
                     Public
                 </Link>
+                <Link href="/react19" sx={{ mx: 1 }}>
+                    React 19 features
+                </Link>
             </Toolbar>
         </AppBar>
     );
